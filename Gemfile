@@ -76,7 +76,7 @@ gem 'rubyzip', require: 'zip'
 gem 'nokogiri'
 # json 3 rejects comments and repeated keys unless asked; extension files are
 # parsed with ExtensionAnalyzer::PACKAGE_JSON_OPTIONS so those still scan.
-gem "json", "~> 3.1"
+gem "json", "~> 3.2"
 
 gem "anthropic", "~> 2.10"
 gem 'dotenv-rails', groups: [:development, :test]
